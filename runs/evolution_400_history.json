@@ -1,0 +1,11 @@
+[
+  {"step": 1, "loss": 5.4892, "face_divergence": 0.720327},
+  {"step": 50, "loss": 2.6827, "face_divergence": 0.943152},
+  {"step": 100, "loss": 2.282, "face_divergence": 0.855285},
+  {"step": 150, "loss": 2.0847, "face_divergence": 0.771894},
+  {"step": 200, "loss": 1.7182, "face_divergence": 0.753949},
+  {"step": 250, "loss": 1.5637, "face_divergence": 0.753715},
+  {"step": 300, "loss": 1.1401, "face_divergence": 0.78828},
+  {"step": 350, "loss": 0.6527, "face_divergence": 0.851577},
+  {"step": 400, "loss": 0.2286, "face_divergence": 0.924255}
+]
