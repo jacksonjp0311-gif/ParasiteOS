@@ -1,0 +1,9 @@
+[
+  {"step": 1, "loss": 5.4954, "face_divergence": 0.720216},
+  {"step": 50, "loss": 2.639, "face_divergence": 0.924009},
+  {"step": 100, "loss": 2.2381, "face_divergence": 0.844545},
+  {"step": 150, "loss": 1.8898, "face_divergence": 0.766936},
+  {"step": 200, "loss": 1.5814, "face_divergence": 0.738482},
+  {"step": 250, "loss": 1.2062, "face_divergence": 0.765823},
+  {"step": 300, "loss": 0.6941, "face_divergence": 0.827735}
+]
