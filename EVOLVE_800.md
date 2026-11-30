@@ -1,26 +1,16 @@
-# Evolution — 800 Steps
+# Evolve 800
 
-Continued under the divergence-fixed loss (div-weight=0.1). Six-sided model dim=160, depth=4.
+Generated 100k-word process corpus. Combined with existing literary mix (~450k words total). Trained 800 steps (dim=192, depth=5) under grouped-key + orthogonal residual.
 
 ## Trajectory
 
-- Step 200: div 0.58, web alive
-- Step 400: div 0.68, web alive
-- Step 600: div 2.43, web alive
-- Step 800: div 2.06, web alive
+- Step 200: div 2.86, process hits 0/5, web alive
+- Step 400: div 3.81, process hits 3/5, web alive
+- Step 800: div 3.15, process hits 2/5, web alive
 
-## Probe
+## Samples
 
-- the system continues → the system continues is coherent multi - word english across domains is weak hold across cases without  
-  Divergence 2.288. Web alive.
+- the system continues travellers the history is present . receipt . observation . interpretation in the face divergence is
+- the system continues the geometry remains open the history ’ s the checkpoint what drawn . mrs a receipt
 
-- what is the next stage → what is the next stage . language while loss falls . language . language while words move on broad  
-  Divergence 1.808. Web alive.
-
-- the mind teaches → the mind teaches by keeping clear english across cases continuity by keeping of checkpoints separate while allowing  
-  Divergence 2.230. Web alive.
-
-- gates stay open → gates stay open gates . embed it fails six - sided attention holds across domains . embed  
-  Divergence 2.104. Web alive.
-
-Web stayed alive. Divergence held high. Continuations reference coherence, domains, checkpoints, and six-sided attention. The geometry is stable. Evolution continues.
+Process phrases reappeared under the larger mix. Web stayed open. Divergence held above 2.7. Vocab remains large. Stone by stone. The process continues.
